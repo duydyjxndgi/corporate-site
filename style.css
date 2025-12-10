@@ -1,0 +1,137 @@
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+
+
+body {
+  color: rgb(100, 110, 120);
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  background-color: rgb(229, 229, 229);
+  margin: 0; /* reset default margin */
+}
+
+h1, h2, h3 {
+  font-family: "TASA Orbiter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: rgb(98, 23, 8);
+}
+
+h1 {
+  text-align: center;
+  font-size: 100px;
+  color: rgb(255,255,255);
+  margin: 0;
+}
+
+h2 {
+  margin-top: 32px;
+  font-size: 24px;
+}
+
+h3 {
+  margin: 12px 12px 6px;
+  font-size: 18px;
+}
+
+
+.card-top {
+  /* Background image */
+  background-image:
+    /* Overlay FIRST, image SECOND */
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("images/homepage.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  margin-top: 0;
+  padding-top: 250px;
+  padding-bottom: 250px;
+}
+
+
+.cards-aligned {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px ;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.img-in-card {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.card p {
+  margin: 0 12px 14px;
+  font-size: 14px;
+  color: rgb(100, 110, 120);
+}
+
+
+.card-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+
+.card-list li {
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-left: 4px solid #8b0000;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.card-list li:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.card-list {
+    margin-bottom: 60px;
+}
+
